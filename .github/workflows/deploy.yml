@@ -1,4 +1,4 @@
-name: De  ploy portfolio
+name: Deploy portfolio
 
 on:
   push:
