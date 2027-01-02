@@ -6,7 +6,7 @@ import Skills from './components/Skills'
 
 function App() {
     return (    
-        <div className="container">
+        <div className="mx-auto max-w-6xl px-6">
             <Header />
             <main>
                 <Hero />

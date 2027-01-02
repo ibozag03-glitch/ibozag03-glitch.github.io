@@ -1,42 +1,42 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap");
 @import "tailwindcss";
- 
-/* Couleurs et polices de la maquette : utilisables comme bg-page, text-muted, font-heading... */
+
 @theme {
-  --color-page: #f4f6fa;
-  --color-ink: #111827;
-  --color-muted: #4b5563;
-  --color-line: #dde2ec;
-  --color-accent: #1f45d6;
-  --color-accent-dark: #0f2a92;
- 
-  --font-sans: "Inter", system-ui, sans-serif;
-  --font-heading: "Space Grotesk", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --color-page: #f4f6fa;
+    --color-ink: #111827;
+    --color-muted: #4b5563;
+    --color-line: #dde2ec;
+    --color-accent: #1f45d6;
+    --color-accent-dark: #0f2a92;
+      
+    --font-sans: "Inter", system-ui, sans-serif;
+    --font-heading: "Space Grotesk", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
- 
+
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
- 
-  @media (prefers-reduced-motion: reduce) {
     html {
-      scroll-behavior: auto;
+        scroll-behavior: smooth;
+        scroll-padding-top: 5rem;
     }
-  }
- 
-  body {
-    @apply bg-page text-ink font-sans leading-relaxed antialiased;
-  }
- 
-  h1,
-  h2,
-  h3 {
-    @apply font-heading font-bold leading-tight;
-  }
- 
-  a:focus-visible {
-    @apply outline-3 outline-offset-3 outline-accent;
-  }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+    }
+
+    body {
+        @apply bg-page text-ink font-sans leading-relaxed antialiased;
+    }
+  
+    h1,
+    h2,
+    h3 {
+        @apply font-heading font-bold leading-tight;
+    }
+  
+    a:focus-visible {
+        @apply outline-3 outline-offset-3 outline-accent;
+    }
 }
